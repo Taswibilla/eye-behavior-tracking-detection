@@ -1,0 +1,9 @@
+flask
+opencv-python
+dlib
+numpy
+scipy
+mediapipe
+Werkzeug
+face_recognition
+psutil

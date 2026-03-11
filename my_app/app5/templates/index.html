@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Detection</title>
+</head>
+<body>
+    <h1>Object Detection with OpenCV and Flask</h1>
+    <div>
+        <a href="{{ url_for('app5.start_video') }}">
+            <button>Start Video</button>
+        </a>
+        <a href="{{ url_for('app5.stop_video') }}">
+            <button>Stop Video</button>
+        </a>
+    </div>
+    <div>
+        <img src="{{ url_for('app5.video_feed') }}" width="1280" height="720">
+    </div>
+</body>
+</html>

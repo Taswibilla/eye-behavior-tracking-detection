@@ -1,0 +1,19 @@
+# Virtual Environments
+venv*/
+__pycache__/
+*.pyc
+
+# Large Model Files
+*.weights
+*.dat
+*.pb
+*.dylib
+
+# Mediapipe full source
+mediapipe/
+
+# Mac files
+.DS_Store
+
+# Uploads
+uploads/

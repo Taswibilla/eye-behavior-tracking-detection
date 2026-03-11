@@ -1,0 +1,6 @@
+[tool.poetry.dependencies]
+python = "^3.9"
+flask = "*"
+opencv-python = "*"
+dlib = "*"
+numpy = "*"

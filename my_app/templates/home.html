@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Home Page</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            margin-bottom: 1.5rem;
+        }
+        button {
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            cursor: pointer;
+            margin: 0.5rem;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Main Home Page</h1>
+    <div>
+        <button onclick="window.location.href='/app1'">Go to App1</button>
+        <button onclick="window.location.href='/app2'">Go to App2</button>
+        <button onclick="window.location.href='/app3'">Go to App3</button>
+        <button onclick="window.location.href='/app4'">Go to App4</button>
+        <button onclick="window.location.href='/app5'">Go to App5</button>
+    </div>
+</body>
+</html>
